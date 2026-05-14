@@ -15,6 +15,8 @@
 # bigger ratio if seen fit. Values are with 0.25 increments.
 %define pixel_ratio 1.0
 
+%define android_version_major 15
+
 %include droid-configs-device/droid-configs.inc
 %include patterns/patterns-sailfish-device-adaptation-pdx225.inc
 %include patterns/patterns-sailfish-device-configuration-pdx225.inc
